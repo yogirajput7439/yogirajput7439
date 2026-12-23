@@ -44,6 +44,9 @@ I build **Machine Learning and AI systems** with a focus on transforming data an
 <a href="https://instagram.com/yogi_rajput__7439"><img src="https://img.shields.io/badge/Instagram-pink?style=for-the-badge&logo=instagram" /></a>
 <a href="https://www.youtube.com/@technical_yogi_2710"><img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube" /></a>
 <a href="https://www.leetcode.com/yogirajput7439"><img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode" /></a>
+<a href="https://yogirajput7439.github.io/Portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 </p>
 
 ---
