@@ -54,7 +54,7 @@ I build **Machine Learning and AI systems** with a focus on transforming data an
 ## 🛠️ Tech Stack
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,javascript,flask,php,mysql,pytorch,tensorflow,sklearn,numpy,pandas,matplotlib" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,javascript,flask,php,mysql,pytorch,tensorflow,sklearn,numpy,reactjs,pandas,matplotlib" />
 </p>
 
 ---
